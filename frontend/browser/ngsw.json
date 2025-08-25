@@ -1,0 +1,77 @@
+{
+  "configVersion": 1,
+  "timestamp": 1755622568853,
+  "index": "/alugai/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/alugai/index.html",
+        "/alugai/main-YBHRZFBX.js",
+        "/alugai/polyfills-B6TNHZQ6.js",
+        "/alugai/styles-WTBERRKI.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/alugai/assets/alugai.svg",
+        "/alugai/assets/icons/icon-128x128.png",
+        "/alugai/assets/icons/icon-144x144.png",
+        "/alugai/assets/icons/icon-152x152.png",
+        "/alugai/assets/icons/icon-192x192.png",
+        "/alugai/assets/icons/icon-384x384.png",
+        "/alugai/assets/icons/icon-512x512.png",
+        "/alugai/assets/icons/icon-72x72.png",
+        "/alugai/assets/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/alugai/assets/alugai.svg": "86d8fe2fac03bf8e4af0c3e312fc5bd6c6257d82",
+    "/alugai/assets/icons/icon-128x128.png": "8c6bdf734578a80693abd46c74240c50d336acea",
+    "/alugai/assets/icons/icon-144x144.png": "cb602165c3650adb4acc151879e2ec8ba3cc15c2",
+    "/alugai/assets/icons/icon-152x152.png": "812b30fc0594eb8aec09d05ec083b25dd51a3239",
+    "/alugai/assets/icons/icon-192x192.png": "de8af5c66fed64e0db441706bab7ec545dd62164",
+    "/alugai/assets/icons/icon-384x384.png": "a1c65dc1bcae59a080f71598de573bc1e67721fe",
+    "/alugai/assets/icons/icon-512x512.png": "81ca26746c6154e7635ce398c703e6e11eec9ccd",
+    "/alugai/assets/icons/icon-72x72.png": "5aff5d39acea538fde16f5976df254bca8f4197b",
+    "/alugai/assets/icons/icon-96x96.png": "025ddccb4eec78e5b6478c2a82a747dbefd73bde",
+    "/alugai/index.html": "58750c482ae70a6a424b3d6400110375e4e285a1",
+    "/alugai/main-YBHRZFBX.js": "276db01efc481219f0f52f79f070ff68494c546d",
+    "/alugai/polyfills-B6TNHZQ6.js": "bf76ac291d7f51c1139b7edcf86b359a30c08c64",
+    "/alugai/styles-WTBERRKI.css": "7715b5ad9363a40301e8b58c284b28538e57cce0"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
